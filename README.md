@@ -23,7 +23,7 @@ I built it to show how I structure a backend service: validation at the edge, on
 
 | Part | Technology |
 |---|---|
-| Runtime | Node.js 20+ (ES modules) |
+| Runtime | Node.js 22+ (ES modules) |
 | Framework | Express 5 |
 | Database | MongoDB with Mongoose 8 |
 | Auth | jsonwebtoken, bcryptjs |
@@ -46,7 +46,7 @@ The API is on http://localhost:5000. Check it with `curl http://localhost:5000/h
 
 ## Run without Docker
 
-You need Node.js 20 or newer and a running MongoDB.
+You need Node.js 22 or newer and a running MongoDB.
 
 ```bash
 npm install

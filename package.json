@@ -4,7 +4,7 @@
   "description": "URL shortener REST API with JWT auth, refresh-token rotation, roles, rate limiting, pagination and CSV import",
   "type": "module",
   "main": "src/server.js",
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=22" },
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
